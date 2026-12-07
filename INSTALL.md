@@ -94,5 +94,8 @@ Forward increments will be added soon.
     fi
 
     ```
+## Setup hibarnate hook
 
+    - Edit `/etc/default/grub` and `/etc/mkinitcpio.conf`.
+    - Follow the configs in `misc` dir from cwd.
 
