@@ -39,9 +39,9 @@ export LESS='-R'
 # [[ $PS1 && -f /usr/share/bash-completion/bash_completion ]] && source /usr/share/bash-completion/bash_completion
 
 # Setup: android-studio
-# export ANDROID_HOME=$HOME/Android/Sdk
-# [ -d $ANDROID_HOME/emulator ] && export PATH=$PATH:$ANDROID_HOME/emulator;
-# [ -d $ANDROID_HOME/platform-tools ] && export PATH=$PATH:$ANDROID_HOME/platform-tools;
+export ANDROID_HOME=$HOME/Android/Sdk
+[ -d $ANDROID_HOME/emulator ] && export PATH=$PATH:$ANDROID_HOME/emulator;
+[ -d $ANDROID_HOME/platform-tools ] && export PATH=$PATH:$ANDROID_HOME/platform-tools;
 
 # Setup: bun
 export BUN_INSTALL=$HOME/.bun
