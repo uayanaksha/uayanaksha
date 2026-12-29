@@ -96,3 +96,8 @@ man() {
 
 eval "$(pyenv init - bash)"
 eval "$(zoxide init bash)"
+
+# Setup: nvm
+[ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"
+[ -s "$NVM_DIR/bash_completion" ] && . "$NVM_DIR/bash_completion"
+[[ -e /usr/share/nvm/init-nvm.sh ]] && source /usr/share/nvm/init-nvm.sh

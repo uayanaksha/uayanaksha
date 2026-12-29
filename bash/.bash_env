@@ -68,9 +68,6 @@ export PATH=$PATH:$JAVA_HOME/bin;
 
 # Setup: nvm
 export NVM_DIR="$HOME/.config/nvm"
-[ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"
-[ -s "$NVM_DIR/bash_completion" ] && . "$NVM_DIR/bash_completion"
-[[ -e /usr/share/nvm/init-nvm.sh ]] && source /usr/share/nvm/init-nvm.sh
 
 # Setup: pyenv
 export PYENV_ROOT="$HOME/.pyenv"
