@@ -3656,4 +3656,9 @@ unfunction grml_status_feature
 # Local variables:
 # mode: sh
 # End:
+
 . "/home/ayanaksha/.deno/env"
+
+# Added by GitButler installer
+export PATH="$HOME/.local/bin:$PATH"
+eval "$(but completions zsh)"
